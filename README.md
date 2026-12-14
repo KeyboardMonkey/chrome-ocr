@@ -32,7 +32,7 @@ Brave alters the output of script-level canvas reads (`getImageData`,
 strict level the readback is replaced with random pixels, which turns any
 OCR pipeline that crops through a canvas into gibberish.
 
-Since 1.1.0 the extension checks canvas readback once per session:
+The extension checks canvas readback once per session:
 
 - **Readback exact:** the selection is cropped and upscaled through a canvas,
   which gives the best accuracy on small text.
