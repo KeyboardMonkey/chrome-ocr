@@ -1,0 +1,23 @@
+This extension bundles the following third-party, open-source components.
+No modifications were made to their source beyond selecting which pre-built
+files to include.
+
+--------------------------------------------------------------------------
+Tesseract.js (lib/tesseract.min.js, lib/worker.min.js)
+https://github.com/naptha/tesseract.js
+Apache License 2.0
+Includes regenerator-runtime (MIT), buffer (MIT), ieee754 (BSD-3-Clause),
+zlib.js (MIT) as bundled sub-dependencies.
+
+--------------------------------------------------------------------------
+Tesseract.js-core (lib/tesseract-core-lstm.wasm(.js),
+lib/tesseract-core-simd-lstm.wasm(.js))
+https://github.com/naptha/tesseract.js-core
+Apache License 2.0
+A WebAssembly build of the Tesseract OCR engine (Apache License 2.0),
+https://github.com/tesseract-ocr/tesseract
+
+--------------------------------------------------------------------------
+English trained data (lib/eng.traineddata)
+https://github.com/tesseract-ocr/tessdata_fast
+Apache License 2.0

@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Screen OCR Snip",
+  "version": "1.1.0",
+  "description": "Drag-select any region of a page and copy the text it contains, including text inside images and video, straight to your clipboard. Runs fully offline, no data ever leaves your machine.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite",
+    "offscreen"
+  ],
+  "host_permissions": [],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "Snip and OCR (Alt+Shift+O)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+O"
+      },
+      "description": "Start region OCR snip"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "lib/worker.min.js",
+        "lib/tesseract.min.js",
+        "lib/tesseract-core-lstm.wasm.js",
+        "lib/tesseract-core-lstm.wasm",
+        "lib/tesseract-core-simd-lstm.wasm.js",
+        "lib/tesseract-core-simd-lstm.wasm",
+        "lib/eng.traineddata"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
