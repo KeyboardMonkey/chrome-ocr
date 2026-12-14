@@ -54,6 +54,8 @@ read less reliably. Zooming the page in before snipping compensates.
 
 ## What is on disk
 
-About 18 MB, almost all of it the Tesseract WASM engine (SIMD and non-SIMD
-builds, chosen at runtime) and the English `tessdata_fast` model. See
+About 11.6 MB: the Tesseract WASM engine in SIMD and non-SIMD builds (about
+3.8 MB each, chosen at runtime by CPU support) and the English
+`tessdata_fast` model (about 3.9 MB). Each engine file embeds its WASM
+binary as base64, so no separate `.wasm` files are needed. See
 `LICENSE-THIRD-PARTY.txt` for attribution.

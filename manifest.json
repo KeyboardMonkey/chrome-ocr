@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Screen OCR Snip",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Drag-select any region of a page and copy the text it contains, including text inside images and video, straight to your clipboard. Runs fully offline, no data ever leaves your machine.",
   "permissions": [
     "activeTab",
@@ -43,9 +43,7 @@
         "lib/worker.min.js",
         "lib/tesseract.min.js",
         "lib/tesseract-core-lstm.wasm.js",
-        "lib/tesseract-core-lstm.wasm",
         "lib/tesseract-core-simd-lstm.wasm.js",
-        "lib/tesseract-core-simd-lstm.wasm",
         "lib/eng.traineddata"
       ],
       "matches": [
